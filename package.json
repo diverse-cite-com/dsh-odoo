@@ -1,5 +1,5 @@
 {
-  "name": "dsh-odoo",
+  "name": "dsh-odoo-maison",
   "version": "0.1.1",
   "description": "Read-only Odoo tools for DeepSeek Harness, extended for the Maison workspace: knowledge-base pages, PR tasks, opt-in draft create.",
   "homepage": "https://github.com/maxmilian/dsh-odoo#readme",
