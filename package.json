@@ -1,7 +1,7 @@
 {
   "name": "dsh-odoo",
   "version": "0.1.1",
-  "description": "Read-only Odoo tools for DeepSeek Harness, with an opt-in restricted draft-create tool.",
+  "description": "Read-only Odoo tools for DeepSeek Harness, extended for the Maison workspace: knowledge-base pages, PR tasks, opt-in draft create.",
   "homepage": "https://github.com/maxmilian/dsh-odoo#readme",
   "bugs": {
     "url": "https://github.com/maxmilian/dsh-odoo/issues"
@@ -48,6 +48,7 @@
   "license": "MIT",
   "packageManager": "bun@1.3.5",
   "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0",
     "node": "^22.19.0 || >=24.0.0"
   },
   "publishConfig": {

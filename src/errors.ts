@@ -17,6 +17,7 @@ export type OdooErrorCode =
   | 'ODOO_QUERY_ERROR'
   | 'MODEL_NOT_ALLOWED'
   | 'WRITE_DISABLED'
+  | 'PATCH_ANCHOR'
   | 'TRANSPORT_UNSUPPORTED'
   | 'ODOO_HTTP_ERROR'
 
@@ -105,6 +106,7 @@ const DETAIL_CODES: ReadonlySet<OdooErrorCode> = new Set<OdooErrorCode>([
 const CODE_MESSAGES: Readonly<Record<OdooErrorCode, string>> = {
   INVALID_CONFIG: 'The Odoo configuration is invalid.',
   INVALID_INPUT: 'The Odoo request input is invalid.',
+  PATCH_ANCHOR: 'A knowledge-page patch anchor did not match exactly once.',
   AUTHENTICATION_FAILED: 'Odoo rejected the credentials. Check db, username, and apiKey.',
   PERMISSION_DENIED: 'Odoo denied access to this resource.',
   NOT_FOUND: 'The requested Odoo record no longer exists.',

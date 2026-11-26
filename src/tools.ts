@@ -5,6 +5,7 @@ import type { OdooClient } from './client.js'
 import type { Locale } from './config.js'
 import type { OdooMessages } from './locales.js'
 import { odooMessages } from './locales.js'
+import type { Patch } from './knowledge.js'
 import { READ_MODELS, WRITE_MODELS } from './models.js'
 import type { JsonObject, JsonValue } from './types.js'
 
@@ -35,8 +36,12 @@ export function createOdooTools(
     serverInfoTool(client, messages),
     describeModelTool(client, messages),
     searchReadTool(client, messages),
+    kbReadTool(client),
   ]
-  if (allowWrite) tools.push(createDraftTool(client, messages))
+  if (allowWrite) {
+    tools.push(kbPatchTool(client), kbCreateTool(client), prTaskTool(client))
+    tools.push(createDraftTool(client, messages))
+  }
   return tools
 }
 
@@ -108,6 +113,107 @@ function searchReadTool(client: OdooClient, messages: OdooMessages): ToolDefinit
         exec.signal,
       ),
     isConcurrencySafe: () => true,
+  })
+}
+
+/** Turns the tool argument into validated [old, new] pairs. */
+function toPatches(value: JsonValue): Patch[] {
+  if (!Array.isArray(value) || value.length === 0) {
+    throw new Error('patches must be a non-empty array of [old, new] string pairs')
+  }
+  return value.map(entry => {
+    if (!Array.isArray(entry) || entry.length !== 2 || typeof entry[0] !== 'string' || typeof entry[1] !== 'string') {
+      throw new Error('every patch must be a [old, new] pair of strings')
+    }
+    return [entry[0], entry[1]] as const
+  })
+}
+
+/** Reads one knowledge-base page. */
+function kbReadTool(client: OdooClient): ToolDefinition {
+  return defineTool({
+    name: 'odoo_kb_read',
+    description:
+      'Read one Odoo knowledge-base page (document.page) by id, including its HTML content. Returns name, parent, write_date, the content and its length.',
+    parameters: {
+      id: {
+        type: 'integer',
+        required: true,
+        description: 'document.page id',
+      },
+    },
+    output: JSON_OUTPUT,
+    execute: (args, exec) => client.readPage(args.id, exec.signal),
+    isConcurrencySafe: () => true,
+  })
+}
+
+/** Applies exact-anchor replacements to one knowledge page. */
+function kbPatchTool(client: OdooClient): ToolDefinition {
+  return defineTool({
+    name: 'odoo_kb_patch',
+    description:
+      'Patch one knowledge-base page with exact-anchor replacements. Every anchor must match exactly once, otherwise nothing is written. Pass patches as an array of [old, new] string pairs.',
+    parameters: {
+      id: { type: 'integer', required: true, description: 'document.page id' },
+      patches: {
+        type: 'array',
+        required: true,
+        items: { type: 'json' },
+        description: 'Array of [old, new] string pairs; each old must occur exactly once',
+      },
+    },
+    output: JSON_OUTPUT,
+    execute: (args, exec) => client.patchPage(args.id, toPatches(args.patches), exec.signal),
+    isConcurrencySafe: () => false,
+  })
+}
+
+/** Creates one knowledge page under an existing category. */
+function kbCreateTool(client: OdooClient): ToolDefinition {
+  return defineTool({
+    name: 'odoo_kb_create',
+    description:
+      'Create one knowledge-base page (document.page) under an existing parent page. The page is the deliverable: write the finished HTML content here, not to a file.',
+    parameters: {
+      name: { type: 'string', required: true, description: 'Page title, 1-200 characters' },
+      parentId: { type: 'integer', required: true, description: 'Parent document.page id (the project category)' },
+      content: { type: 'string', required: true, description: 'Full HTML content of the page' },
+    },
+    output: JSON_OUTPUT,
+    execute: (args, exec) =>
+      client.createPage({ name: args.name, parentId: args.parentId, content: args.content }, exec.signal),
+    isConcurrencySafe: () => false,
+  })
+}
+
+/** Creates or updates the single PR task identified by its pr_uri. */
+function prTaskTool(client: OdooClient): ToolDefinition {
+  return defineTool({
+    name: 'odoo_pr_task',
+    description:
+      'Create or update the single project-development task that carries one pull request, keyed by pr_uri. Never creates a duplicate: an existing task with the same pr_uri is updated.',
+    parameters: {
+      name: { type: 'string', required: true, description: 'Task name' },
+      prUri: { type: 'string', required: true, description: 'Pull request URL, the task key' },
+      prState: {
+        type: 'string',
+        description: 'open, merged or closed',
+      },
+      userId: { type: 'integer', description: 'Odoo user id to assign (Benoît)' },
+    },
+    output: JSON_OUTPUT,
+    execute: (args, exec) =>
+      client.upsertPrTask(
+        {
+          name: args.name,
+          prUri: args.prUri,
+          ...(args.prState === undefined ? {} : { prState: args.prState }),
+          ...(args.userId === undefined ? {} : { userId: args.userId }),
+        },
+        exec.signal,
+      ),
+    isConcurrencySafe: () => false,
   })
 }
 

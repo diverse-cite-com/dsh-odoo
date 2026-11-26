@@ -14,6 +14,9 @@ export const READ_MODELS = [
   'project.task',
   'crm.lead',
   'stock.quant',
+  // Maison additions: the knowledge base and the PR tasks we live in.
+  'document.page',
+  'hermes_n2_support.project_development',
 ] as const
 
 /** An Odoo model that the read-only tools accept. */
@@ -125,6 +128,15 @@ export const DEFAULT_FIELDS = {
     'date_deadline',
   ],
   'stock.quant': ['id', 'product_id', 'location_id', 'quantity', 'available_quantity', 'lot_id'],
+  'document.page': ['id', 'name', 'parent_id', 'type', 'write_date'],
+  'hermes_n2_support.project_development': [
+    'id',
+    'name',
+    'pr_uri',
+    'pr_state',
+    'user_ids',
+    'write_date',
+  ],
 } as const satisfies Record<ReadModel, readonly string[]>
 
 /** Validation rule for one field accepted by draft creation. */
@@ -153,6 +165,12 @@ export const CREATE_FIELDS = {
     user_ids: { kind: 'intArray', maxItems: 10 },
   },
 } as const satisfies Record<WriteModel, Record<string, FieldRule>>
+
+/** The knowledge-base model: one Odoo page holding a deliverable. */
+export const KB_MODEL = 'document.page' as const
+
+/** The project-model task record that carries one pull request. */
+export const PR_TASK_MODEL = 'hermes_n2_support.project_development' as const
 
 /** Fields a caller may never set, because drafts always use the default state. */
 export const FORBIDDEN_CREATE_FIELDS = {

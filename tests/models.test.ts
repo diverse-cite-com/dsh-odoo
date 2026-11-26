@@ -13,11 +13,14 @@ import {
 } from '../src/models.js'
 
 describe('read model allow list', () => {
-  it('contains exactly the fourteen specified models', () => {
-    expect(READ_MODELS).toHaveLength(14)
-    expect(new Set(READ_MODELS).size).toBe(14)
+  it('contains the fourteen standard models plus the two Maison ones', () => {
+    expect(READ_MODELS).toHaveLength(16)
+    expect(new Set(READ_MODELS).size).toBe(16)
     expect(READ_MODELS).toContain('res.partner')
     expect(READ_MODELS).toContain('stock.quant')
+    // Maison additions: the knowledge base and the PR task model.
+    expect(READ_MODELS).toContain('document.page')
+    expect(READ_MODELS).toContain('hermes_n2_support.project_development')
   })
 
   it('recognises only allow-listed models', () => {

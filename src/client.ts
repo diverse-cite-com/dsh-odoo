@@ -8,10 +8,13 @@ import {
   validatePagination,
 } from './domain.js'
 import { configError, OdooApiError } from './errors.js'
+import { applyPatch, assertPageName, type Patch } from './knowledge.js'
 import type { ReadModel } from './models.js'
 import {
   BINARY_FIELDS,
   CREATE_READBACK_FIELDS,
+  KB_MODEL,
+  PR_TASK_MODEL,
   isReadModel,
   isWriteModel,
   MAX_DESCRIBE_FIELDS,
@@ -192,6 +195,114 @@ export class OdooClient {
       })
     }
     return { data: pick(record, CREATE_READBACK_FIELDS[model]), meta: { model } }
+  }
+
+  /** Rejects a write when the profile did not opt in. */
+  #assertWritable(action: string): void {
+    if (!this.config.allowWrite) {
+      throw new OdooApiError(`${action} is disabled. Set allowWrite to true to enable it.`, {
+        code: 'WRITE_DISABLED',
+      })
+    }
+  }
+
+  /** Reads one knowledge-base page, content included. */
+  async readPage(id: number, signal?: AbortSignal): Promise<ApiResult<JsonObject>> {
+    const rows = await this.execute(
+      KB_MODEL,
+      'read',
+      [[id], ['name', 'content', 'parent_id', 'type', 'write_date']],
+      {},
+      signal,
+    )
+    const record = Array.isArray(rows) ? rows[0] : undefined
+    if (!isJsonObject(record)) {
+      throw new OdooApiError('Odoo returned an unexpected read result.', {
+        code: 'INVALID_RESPONSE',
+        model: KB_MODEL,
+      })
+    }
+    const content = typeof record.content === 'string' ? record.content : ''
+    return { data: { ...record, contentChars: content.length }, meta: { model: KB_MODEL } }
+  }
+
+  /** Replaces exact anchors inside one knowledge page. */
+  async patchPage(
+    id: number,
+    patches: readonly Patch[],
+    signal?: AbortSignal,
+  ): Promise<ApiResult<JsonObject>> {
+    this.#assertWritable('Patching a knowledge page')
+    const current = await this.readPage(id, signal)
+    const content = typeof current.data.content === 'string' ? current.data.content : ''
+    const next = applyPatch(content, patches)
+    await this.execute(KB_MODEL, 'write', [[id], { content: next }], {}, signal)
+    return {
+      data: { id, replacements: patches.length, contentChars: next.length },
+      meta: { model: KB_MODEL },
+    }
+  }
+
+  /** Creates one knowledge page under an existing parent. */
+  async createPage(
+    params: { name: string; parentId: number; content: string },
+    signal?: AbortSignal,
+  ): Promise<ApiResult<JsonObject>> {
+    this.#assertWritable('Creating a knowledge page')
+    assertPageName(params.name)
+    const values: JsonObject = {
+      name: params.name.trim(),
+      parent_id: params.parentId,
+      content: params.content,
+      type: 'content',
+    }
+    const id = await this.execute(KB_MODEL, 'create', [values], {}, signal)
+    if (!Number.isSafeInteger(id) || (id as number) < 1) {
+      throw new OdooApiError('Odoo returned an unexpected create result.', {
+        code: 'INVALID_RESPONSE',
+        model: KB_MODEL,
+      })
+    }
+    return {
+      data: { id: id as number, name: params.name.trim(), contentChars: params.content.length },
+      meta: { model: KB_MODEL },
+    }
+  }
+
+  /** Creates or updates the single PR task identified by its pr_uri. */
+  async upsertPrTask(
+    params: { name: string; prUri: string; prState?: string; userId?: number },
+    signal?: AbortSignal,
+  ): Promise<ApiResult<JsonObject>> {
+    this.#assertWritable('Upserting a PR task')
+    const prUri = params.prUri.trim()
+    if (prUri.length === 0) {
+      throw new OdooApiError('pr_uri must not be empty.', { code: 'INVALID_INPUT' })
+    }
+    const rows = await this.execute(
+      PR_TASK_MODEL,
+      'search_read',
+      [[['pr_uri', '=', prUri]], ['id', 'name', 'pr_state']],
+      { limit: 1 },
+      signal,
+    )
+    const existing = Array.isArray(rows) ? rows[0] : undefined
+    const values: JsonObject = { name: params.name, pr_uri: prUri }
+    if (params.prState !== undefined) values.pr_state = params.prState
+    if (params.userId !== undefined) values.user_ids = [[4, params.userId]]
+    if (isJsonObject(existing)) {
+      const id = existing.id
+      if (typeof id !== 'number' || !Number.isSafeInteger(id)) {
+        throw new OdooApiError('Odoo returned an unexpected task id.', {
+          code: 'INVALID_RESPONSE',
+          model: PR_TASK_MODEL,
+        })
+      }
+      await this.execute(PR_TASK_MODEL, 'write', [[id], values], {}, signal)
+      return { data: { id, updated: true }, meta: { model: PR_TASK_MODEL } }
+    }
+    const created = await this.execute(PR_TASK_MODEL, 'create', [values], {}, signal)
+    return { data: { id: created, created: true }, meta: { model: PR_TASK_MODEL } }
   }
 
   /** Loads and caches the raw fields_get payload for one model. */

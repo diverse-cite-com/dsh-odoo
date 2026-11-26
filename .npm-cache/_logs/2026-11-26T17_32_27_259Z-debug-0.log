@@ -1,0 +1,603 @@
+0 verbose cli /Users/bvezina/.hermes/node/bin/node /Users/bvezina/.local/bin/npm
+1 info using npm@10.9.8
+2 info using node@v22.23.1
+3 silly config load:file:/Users/bvezina/.hermes/node/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/bvezina/Documents/deepseek-harness/default-workspace/dsh-odoo/.npmrc
+5 silly config load:file:/Users/bvezina/.npmrc
+6 silly config load:file:/Users/bvezina/.hermes/node/etc/npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" "./.npm-cache" "--no-audit" "--no-fund"
+9 verbose logfile logs-max:10 dir:/Users/bvezina/Documents/deepseek-harness/default-workspace/dsh-odoo/.npm-cache/_logs/2026-11-26T17_32_27_259Z-
+10 verbose logfile /Users/bvezina/Documents/deepseek-harness/default-workspace/dsh-odoo/.npm-cache/_logs/2026-11-26T17_32_27_259Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest @biomejs/biome@^2.5.10
+15 silly packumentCache full:https://registry.npmjs.org/@biomejs%2fbiome cache-miss
+16 http cache https://registry.npmjs.org/@biomejs%2fbiome 7ms (cache hit)
+17 silly packumentCache full:https://registry.npmjs.org/@biomejs%2fbiome set size:405068 disposed:false
+18 silly fetch manifest @deepseek-ai/cordis@^4.0.4
+19 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fcordis cache-miss
+20 http cache https://registry.npmjs.org/@deepseek-ai%2fcordis 2ms (cache hit)
+21 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fcordis set size:33620 disposed:false
+22 silly fetch manifest @deepseek-ai/cordis-plugin-include@~1.1.0
+23 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fcordis-plugin-include cache-miss
+24 http cache https://registry.npmjs.org/@deepseek-ai%2fcordis-plugin-include 2ms (cache hit)
+25 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fcordis-plugin-include set size:32163 disposed:false
+26 silly fetch manifest @deepseek-ai/cordis-plugin-loader@~1.1.0
+27 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fcordis-plugin-loader cache-miss
+28 http cache https://registry.npmjs.org/@deepseek-ai%2fcordis-plugin-loader 1ms (cache hit)
+29 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fcordis-plugin-loader set size:32760 disposed:false
+30 silly fetch manifest node-addon-require-builtin@^0.1.9
+31 silly packumentCache full:https://registry.npmjs.org/node-addon-require-builtin cache-miss
+32 http cache https://registry.npmjs.org/node-addon-require-builtin 2ms (cache hit)
+33 silly packumentCache full:https://registry.npmjs.org/node-addon-require-builtin set size:25312 disposed:false
+34 silly fetch manifest @deepseek-ai/dsh-session-projection@0.1.7-rc.2
+35 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-session-projection cache-miss
+36 http cache https://registry.npmjs.org/@deepseek-ai%2fdsh-session-projection 1ms (cache hit)
+37 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-session-projection set size:134348 disposed:false
+38 silly fetch manifest @deepseek-ai/cordis@~4.0.4
+39 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fcordis cache-hit
+40 silly fetch manifest @deepseek-ai/cordis-plugin-include@~1.0.10
+41 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fcordis-plugin-include cache-hit
+42 silly fetch manifest @deepseek-ai/cordis-plugin-loader@~1.0.6
+43 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fcordis-plugin-loader cache-hit
+44 silly fetch manifest @deepseek-ai/dsh-session@0.1.7-rc.2
+45 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-session cache-miss
+46 http cache https://registry.npmjs.org/@deepseek-ai%2fdsh-session 2ms (cache hit)
+47 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-session set size:141525 disposed:false
+48 silly fetch manifest @deepseek-ai/dsh-scope@0.1.7-rc.2
+49 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-scope cache-miss
+50 http cache https://registry.npmjs.org/@deepseek-ai%2fdsh-scope 1ms (cache hit)
+51 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-scope set size:114694 disposed:false
+52 silly fetch manifest @deepseek-ai/dsh-invariants@0.1.7-rc.2
+53 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-invariants cache-miss
+54 http cache https://registry.npmjs.org/@deepseek-ai%2fdsh-invariants 2ms (cache hit)
+55 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-invariants set size:67904 disposed:false
+56 silly fetch manifest @deepseek-ai/dsh-tools@^0.1.7-rc.2
+57 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-tools cache-miss
+58 http cache https://registry.npmjs.org/@deepseek-ai%2fdsh-tools 1ms (cache hit)
+59 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-tools set size:168657 disposed:false
+60 silly fetch manifest @deepseek-ai/dsh-agent@0.1.7-rc.2
+61 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-agent cache-miss
+62 http cache https://registry.npmjs.org/@deepseek-ai%2fdsh-agent 2ms (cache hit)
+63 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-agent set size:157514 disposed:false
+64 silly fetch manifest @deepseek-ai/dsh-llm@0.1.7-rc.2
+65 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-llm cache-miss
+66 http cache https://registry.npmjs.org/@deepseek-ai%2fdsh-llm 1ms (cache hit)
+67 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-llm set size:153794 disposed:false
+68 silly fetch manifest @deepseek-ai/dsh-system-prompt@0.1.7-rc.2
+69 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-system-prompt cache-miss
+70 http cache https://registry.npmjs.org/@deepseek-ai%2fdsh-system-prompt 1ms (cache hit)
+71 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-system-prompt set size:129131 disposed:false
+72 silly fetch manifest @deepseek-ai/dsh-typert-protocol@0.1.7-rc.2
+73 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-typert-protocol cache-miss
+74 http cache https://registry.npmjs.org/@deepseek-ai%2fdsh-typert-protocol 1ms (cache hit)
+75 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-typert-protocol set size:118114 disposed:false
+76 silly fetch manifest @deepseek-ai/dsh-util-values@0.1.7-rc.2
+77 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-util-values cache-miss
+78 http cache https://registry.npmjs.org/@deepseek-ai%2fdsh-util-values 1ms (cache hit)
+79 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-util-values set size:88365 disposed:false
+80 silly fetch manifest @deepseek-ai/dsh-workspace@0.1.7-rc.2
+81 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-workspace cache-miss
+82 http cache https://registry.npmjs.org/@deepseek-ai%2fdsh-workspace 1ms (cache hit)
+83 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-workspace set size:152044 disposed:false
+84 silly fetch manifest @deepseek-ai/dsh-session-persistence@0.1.7-rc.2
+85 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-session-persistence cache-miss
+86 http cache https://registry.npmjs.org/@deepseek-ai%2fdsh-session-persistence 1ms (cache hit)
+87 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-session-persistence set size:136207 disposed:false
+88 silly fetch manifest @deepseek-ai/dsh-brand@0.1.7-rc.2
+89 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-brand cache-miss
+90 http cache https://registry.npmjs.org/@deepseek-ai%2fdsh-brand 1ms (cache hit)
+91 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-brand set size:111781 disposed:false
+92 silly fetch manifest @deepseek-ai/dsh-timeout@0.1.7-rc.2
+93 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-timeout cache-miss
+94 http cache https://registry.npmjs.org/@deepseek-ai%2fdsh-timeout 2ms (cache hit)
+95 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-timeout set size:113755 disposed:false
+96 silly fetch manifest @deepseek-ai/dsh-storage@0.1.7-rc.2
+97 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-storage cache-miss
+98 http cache https://registry.npmjs.org/@deepseek-ai%2fdsh-storage 1ms (cache hit)
+99 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-storage set size:113378 disposed:false
+100 silly fetch manifest @deepseek-ai/dsh-storage-domain@0.1.7-rc.2
+101 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-storage-domain cache-miss
+102 http cache https://registry.npmjs.org/@deepseek-ai%2fdsh-storage-domain 1ms (cache hit)
+103 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-storage-domain set size:128301 disposed:false
+104 silly fetch manifest @deepseek-ai/dsh-ptc-runtime@0.1.7-rc.2
+105 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-ptc-runtime cache-miss
+106 http cache https://registry.npmjs.org/@deepseek-ai%2fdsh-ptc-runtime 1ms (cache hit)
+107 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-ptc-runtime set size:66859 disposed:false
+108 silly fetch manifest @deepseek-ai/dsh-sandbox@0.1.7-rc.2
+109 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-sandbox cache-miss
+110 http cache https://registry.npmjs.org/@deepseek-ai%2fdsh-sandbox 1ms (cache hit)
+111 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-sandbox set size:126632 disposed:false
+112 silly fetch manifest @deepseek-ai/dsh-sandbox-policy@0.1.7-rc.2
+113 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-sandbox-policy cache-miss
+114 http cache https://registry.npmjs.org/@deepseek-ai%2fdsh-sandbox-policy 1ms (cache hit)
+115 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-sandbox-policy set size:149897 disposed:false
+116 silly fetch manifest @deepseek-ai/dsh-user-approval@0.1.7-rc.2
+117 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-user-approval cache-miss
+118 http cache https://registry.npmjs.org/@deepseek-ai%2fdsh-user-approval 1ms (cache hit)
+119 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-user-approval set size:156330 disposed:false
+120 silly fetch manifest @deepseek-ai/schemastery@^3.18.4
+121 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fschemastery cache-miss
+122 http cache https://registry.npmjs.org/@deepseek-ai%2fschemastery 1ms (cache hit)
+123 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fschemastery set size:30923 disposed:false
+124 silly fetch manifest @types/node@^24.10.1
+125 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+126 http cache https://registry.npmjs.org/@types%2fnode 11ms (cache hit)
+127 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:11226587 disposed:false
+128 silly fetch manifest @vitest/coverage-v8@^4.0.18
+129 silly packumentCache full:https://registry.npmjs.org/@vitest%2fcoverage-v8 cache-miss
+130 http cache https://registry.npmjs.org/@vitest%2fcoverage-v8 5ms (cache hit)
+131 silly packumentCache full:https://registry.npmjs.org/@vitest%2fcoverage-v8 set size:574230 disposed:false
+132 silly fetch manifest @vitest/browser@4.1.12
+133 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser cache-miss
+134 http cache https://registry.npmjs.org/@vitest%2fbrowser 2ms (cache hit)
+135 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser set size:844594 disposed:false
+136 silly fetch manifest vitest@^4.0.18
+137 silly packumentCache full:https://registry.npmjs.org/vitest cache-miss
+138 http cache https://registry.npmjs.org/vitest 3ms (cache hit)
+139 silly packumentCache full:https://registry.npmjs.org/vitest set size:2315392 disposed:false
+140 silly fetch manifest @edge-runtime/vm@*
+141 silly packumentCache full:https://registry.npmjs.org/@edge-runtime%2fvm cache-miss
+142 http cache https://registry.npmjs.org/@edge-runtime%2fvm 1ms (cache hit)
+143 silly packumentCache full:https://registry.npmjs.org/@edge-runtime%2fvm set size:269934 disposed:false
+144 silly fetch manifest @opentelemetry/api@^1.9.0
+145 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi cache-miss
+146 http cache https://registry.npmjs.org/@opentelemetry%2fapi 2ms (cache hit)
+147 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi set size:283794 disposed:false
+148 silly fetch manifest @vitest/browser-playwright@4.1.12
+149 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-playwright cache-miss
+150 http cache https://registry.npmjs.org/@vitest%2fbrowser-playwright 1ms (cache hit)
+151 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-playwright set size:181476 disposed:false
+152 silly fetch manifest playwright@*
+153 silly packumentCache full:https://registry.npmjs.org/playwright cache-miss
+154 http cache https://registry.npmjs.org/playwright 17ms (cache hit)
+155 silly packumentCache full:https://registry.npmjs.org/playwright set size:17074097 disposed:false
+156 silly fetch manifest @vitest/browser-preview@4.1.12
+157 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-preview cache-miss
+158 http cache https://registry.npmjs.org/@vitest%2fbrowser-preview 5ms (cache hit)
+159 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-preview set size:173849 disposed:false
+160 silly fetch manifest @vitest/browser-webdriverio@^4.1.11
+161 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-webdriverio cache-miss
+162 http cache https://registry.npmjs.org/@vitest%2fbrowser-webdriverio 1ms (cache hit)
+163 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-webdriverio set size:147097 disposed:false
+164 silly fetch manifest webdriverio@*
+165 silly packumentCache full:https://registry.npmjs.org/webdriverio cache-miss
+166 http cache https://registry.npmjs.org/webdriverio 4ms (cache hit)
+167 silly packumentCache full:https://registry.npmjs.org/webdriverio set size:3307827 disposed:false
+168 silly fetch manifest puppeteer-core@>=24 <26
+169 silly packumentCache full:https://registry.npmjs.org/puppeteer-core cache-miss
+170 http cache https://registry.npmjs.org/puppeteer-core 3ms (cache hit)
+171 silly packumentCache full:https://registry.npmjs.org/puppeteer-core set size:1625368 disposed:false
+172 silly fetch manifest @vitest/coverage-istanbul@4.1.12
+173 silly packumentCache full:https://registry.npmjs.org/@vitest%2fcoverage-istanbul cache-miss
+174 http cache https://registry.npmjs.org/@vitest%2fcoverage-istanbul 2ms (cache hit)
+175 silly packumentCache full:https://registry.npmjs.org/@vitest%2fcoverage-istanbul set size:737507 disposed:false
+176 silly fetch manifest @vitest/ui@4.1.12
+177 silly packumentCache full:https://registry.npmjs.org/@vitest%2fui cache-miss
+178 http cache https://registry.npmjs.org/@vitest%2fui 2ms (cache hit)
+179 silly packumentCache full:https://registry.npmjs.org/@vitest%2fui set size:1330026 disposed:false
+180 silly fetch manifest happy-dom@*
+181 silly packumentCache full:https://registry.npmjs.org/happy-dom cache-miss
+182 http cache https://registry.npmjs.org/happy-dom 3ms (cache hit)
+183 silly packumentCache full:https://registry.npmjs.org/happy-dom set size:2570034 disposed:false
+184 silly fetch manifest jsdom@*
+185 silly packumentCache full:https://registry.npmjs.org/jsdom cache-miss
+186 http cache https://registry.npmjs.org/jsdom 3ms (cache hit)
+187 silly packumentCache full:https://registry.npmjs.org/jsdom set size:1105705 disposed:false
+188 silly fetch manifest @napi-rs/canvas@^1.0.13
+189 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas cache-miss
+190 http cache https://registry.npmjs.org/@napi-rs%2fcanvas 2ms (cache hit)
+191 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas set size:663039 disposed:false
+192 silly fetch manifest typescript@^5.9.3
+193 silly packumentCache full:https://registry.npmjs.org/typescript cache-miss
+194 http cache https://registry.npmjs.org/typescript 19ms (cache hit)
+195 silly packumentCache full:https://registry.npmjs.org/typescript set size:15980110 disposed:false
+196 silly placeDep ROOT @biomejs/biome@2.6.9 OK for: dsh-odoo@0.1.1 want: ^2.5.10
+197 silly placeDep ROOT @deepseek-ai/cordis@4.1.0 OK for: dsh-odoo@0.1.1 want: ^4.0.4
+198 silly placeDep ROOT @deepseek-ai/dsh-session-projection@0.1.7-rc.2 OK for: dsh-odoo@0.1.1 want: 0.1.7-rc.2
+199 silly placeDep ROOT @deepseek-ai/cordis@4.0.5 REPLACE for: @deepseek-ai/dsh-session-projection@0.1.7-rc.2 want: ~4.0.4
+200 silly placeDep ROOT @deepseek-ai/dsh-session@0.1.7-rc.2 OK for: @deepseek-ai/dsh-session-projection@0.1.7-rc.2 want: 0.1.7-rc.2
+201 silly placeDep ROOT @deepseek-ai/dsh-scope@0.1.7-rc.2 OK for: @deepseek-ai/dsh-session@0.1.7-rc.2 want: 0.1.7-rc.2
+202 silly placeDep ROOT @deepseek-ai/dsh-invariants@0.1.7-rc.2 OK for: @deepseek-ai/dsh-scope@0.1.7-rc.2 want: 0.1.7-rc.2
+203 silly placeDep ROOT @deepseek-ai/dsh-tools@0.1.7-rc.2 OK for: dsh-odoo@0.1.1 want: ^0.1.7-rc.2
+204 silly placeDep ROOT @deepseek-ai/dsh-llm@0.1.7-rc.2 OK for: @deepseek-ai/dsh-tools@0.1.7-rc.2 want: 0.1.7-rc.2
+205 silly placeDep ROOT @deepseek-ai/dsh-agent@0.1.7-rc.2 OK for: @deepseek-ai/dsh-tools@0.1.7-rc.2 want: 0.1.7-rc.2
+206 silly placeDep ROOT @deepseek-ai/dsh-util-values@0.1.7-rc.2 OK for: @deepseek-ai/dsh-agent@0.1.7-rc.2 want: 0.1.7-rc.2
+207 silly placeDep ROOT @deepseek-ai/dsh-system-prompt@0.1.7-rc.2 OK for: @deepseek-ai/dsh-agent@0.1.7-rc.2 want: 0.1.7-rc.2
+208 silly placeDep ROOT @deepseek-ai/dsh-typert-protocol@0.1.7-rc.2 OK for: @deepseek-ai/dsh-agent@0.1.7-rc.2 want: 0.1.7-rc.2
+209 silly placeDep ROOT @deepseek-ai/dsh-sandbox@0.1.7-rc.2 OK for: @deepseek-ai/dsh-tools@0.1.7-rc.2 want: 0.1.7-rc.2
+210 silly placeDep ROOT @deepseek-ai/dsh-ptc-runtime@0.1.7-rc.2 OK for: @deepseek-ai/dsh-tools@0.1.7-rc.2 want: 0.1.7-rc.2
+211 silly placeDep ROOT @deepseek-ai/dsh-user-approval@0.1.7-rc.2 OK for: @deepseek-ai/dsh-tools@0.1.7-rc.2 want: 0.1.7-rc.2
+212 silly placeDep ROOT @deepseek-ai/dsh-brand@0.1.7-rc.2 OK for: @deepseek-ai/dsh-user-approval@0.1.7-rc.2 want: 0.1.7-rc.2
+213 silly placeDep ROOT @deepseek-ai/dsh-sandbox-policy@0.1.7-rc.2 OK for: @deepseek-ai/dsh-tools@0.1.7-rc.2 want: 0.1.7-rc.2
+214 silly placeDep ROOT @deepseek-ai/schemastery@3.19.0 OK for: dsh-odoo@0.1.1 want: ^3.18.4
+215 silly placeDep ROOT @types/node@24.19.4 OK for: dsh-odoo@0.1.1 want: ^24.10.1
+216 silly placeDep ROOT @vitest/coverage-v8@4.1.12 OK for: dsh-odoo@0.1.1 want: ^4.0.18
+217 silly placeDep ROOT vitest@4.1.12 OK for: @vitest/coverage-v8@4.1.12 want: 4.1.12
+218 silly placeDep ROOT typescript@5.9.3 OK for: dsh-odoo@0.1.1 want: ^5.9.3
+219 silly fetch manifest @biomejs/cli-linux-x64@2.6.9
+220 silly packumentCache full:https://registry.npmjs.org/@biomejs%2fcli-linux-x64 cache-miss
+221 silly fetch manifest @biomejs/cli-win32-x64@2.6.9
+222 silly packumentCache full:https://registry.npmjs.org/@biomejs%2fcli-win32-x64 cache-miss
+223 silly fetch manifest @biomejs/cli-darwin-x64@2.6.9
+224 silly packumentCache full:https://registry.npmjs.org/@biomejs%2fcli-darwin-x64 cache-miss
+225 silly fetch manifest @biomejs/cli-android-x64@2.6.9
+226 silly packumentCache full:https://registry.npmjs.org/@biomejs%2fcli-android-x64 cache-miss
+227 silly fetch manifest @biomejs/cli-linux-arm64@2.6.9
+228 silly packumentCache full:https://registry.npmjs.org/@biomejs%2fcli-linux-arm64 cache-miss
+229 silly fetch manifest @biomejs/cli-win32-arm64@2.6.9
+230 silly packumentCache full:https://registry.npmjs.org/@biomejs%2fcli-win32-arm64 cache-miss
+231 silly fetch manifest @biomejs/cli-darwin-arm64@2.6.9
+232 silly packumentCache full:https://registry.npmjs.org/@biomejs%2fcli-darwin-arm64 cache-miss
+233 silly fetch manifest @biomejs/cli-android-arm64@2.6.9
+234 silly packumentCache full:https://registry.npmjs.org/@biomejs%2fcli-android-arm64 cache-miss
+235 silly fetch manifest @biomejs/cli-linux-x64-musl@2.6.9
+236 silly packumentCache full:https://registry.npmjs.org/@biomejs%2fcli-linux-x64-musl cache-miss
+237 silly fetch manifest @biomejs/cli-linux-arm64-musl@2.6.9
+238 silly packumentCache full:https://registry.npmjs.org/@biomejs%2fcli-linux-arm64-musl cache-miss
+239 silly fetch manifest @deepseek-ai/cosmokit@~1.9.0
+240 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fcosmokit cache-miss
+241 silly fetch manifest @standard-schema/spec@^1.1.0
+242 silly packumentCache full:https://registry.npmjs.org/@standard-schema%2fspec cache-miss
+243 silly fetch manifest zod@^4.4.3
+244 silly packumentCache full:https://registry.npmjs.org/zod cache-miss
+245 silly fetch manifest @deepseek-ai/schemastery@~3.18.4
+246 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fschemastery cache-hit
+247 silly fetch manifest @deepseek-ai/cosmokit@~1.8.6
+248 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fcosmokit cache-miss
+249 silly fetch manifest @standard-schema/spec@^1.1.0
+250 silly packumentCache full:https://registry.npmjs.org/@standard-schema%2fspec cache-miss
+251 http cache https://registry.npmjs.org/@biomejs%2fcli-linux-arm64 6ms (cache hit)
+252 silly packumentCache full:https://registry.npmjs.org/@biomejs%2fcli-linux-arm64 set size:278891 disposed:false
+253 silly fetch manifest zod@^4.4.3
+254 silly packumentCache full:https://registry.npmjs.org/zod cache-miss
+255 http cache https://registry.npmjs.org/@biomejs%2fcli-darwin-arm64 8ms (cache hit)
+256 silly packumentCache full:https://registry.npmjs.org/@biomejs%2fcli-darwin-arm64 set size:276227 disposed:false
+257 silly fetch manifest zod@^4.4.3
+258 silly packumentCache full:https://registry.npmjs.org/zod cache-miss
+259 http cache https://registry.npmjs.org/@biomejs%2fcli-darwin-x64 10ms (cache hit)
+260 silly packumentCache full:https://registry.npmjs.org/@biomejs%2fcli-darwin-x64 set size:274375 disposed:false
+261 silly fetch manifest @deepseek-ai/dsh-util-crypto@0.1.7-rc.2
+262 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-util-crypto cache-miss
+263 http cache https://registry.npmjs.org/@biomejs%2fcli-linux-x64 11ms (cache hit)
+264 silly packumentCache full:https://registry.npmjs.org/@biomejs%2fcli-linux-x64 set size:276669 disposed:false
+265 silly fetch manifest @deepseek-ai/cosmokit@~1.9.0
+266 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fcosmokit cache-miss
+267 http cache https://registry.npmjs.org/@biomejs%2fcli-linux-x64-musl 12ms (cache hit)
+268 silly packumentCache full:https://registry.npmjs.org/@biomejs%2fcli-linux-x64-musl set size:239508 disposed:false
+269 silly fetch manifest @standard-schema/spec@^1.1.0
+270 silly packumentCache full:https://registry.npmjs.org/@standard-schema%2fspec cache-miss
+271 http cache https://registry.npmjs.org/@biomejs%2fcli-android-arm64 12ms (cache hit)
+272 silly packumentCache full:https://registry.npmjs.org/@biomejs%2fcli-android-arm64 set size:18362 disposed:false
+273 silly fetch manifest undici-types@>=7.24.0 <7.24.7
+274 silly packumentCache full:https://registry.npmjs.org/undici-types cache-miss
+275 http cache https://registry.npmjs.org/@biomejs%2fcli-android-x64 14ms (cache hit)
+276 silly packumentCache full:https://registry.npmjs.org/@biomejs%2fcli-android-x64 set size:18235 disposed:false
+277 silly fetch manifest obug@^2.1.1
+278 silly packumentCache full:https://registry.npmjs.org/obug cache-miss
+279 http cache https://registry.npmjs.org/@biomejs%2fcli-win32-x64 14ms (cache hit)
+280 silly packumentCache full:https://registry.npmjs.org/@biomejs%2fcli-win32-x64 set size:273291 disposed:false
+281 silly fetch manifest std-env@^4.0.0-rc.1
+282 silly packumentCache full:https://registry.npmjs.org/std-env cache-miss
+283 http cache https://registry.npmjs.org/@biomejs%2fcli-win32-arm64 14ms (cache hit)
+284 silly packumentCache full:https://registry.npmjs.org/@biomejs%2fcli-win32-arm64 set size:275309 disposed:false
+285 silly fetch manifest magicast@^0.5.2
+286 silly packumentCache full:https://registry.npmjs.org/magicast cache-miss
+287 http cache https://registry.npmjs.org/@standard-schema%2fspec 15ms (cache hit)
+288 silly packumentCache full:https://registry.npmjs.org/@standard-schema%2fspec set size:27284 disposed:false
+289 silly fetch manifest tinyrainbow@^3.1.0
+290 silly packumentCache full:https://registry.npmjs.org/tinyrainbow cache-miss
+291 http cache https://registry.npmjs.org/@deepseek-ai%2fcosmokit 16ms (cache hit)
+292 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fcosmokit set size:28562 disposed:false
+293 silly fetch manifest @vitest/utils@4.1.12
+294 silly packumentCache full:https://registry.npmjs.org/@vitest%2futils cache-miss
+295 http cache https://registry.npmjs.org/@biomejs%2fcli-linux-arm64-musl 17ms (cache hit)
+296 silly packumentCache full:https://registry.npmjs.org/@biomejs%2fcli-linux-arm64-musl set size:241346 disposed:false
+297 silly fetch manifest istanbul-reports@^3.2.0
+298 silly packumentCache full:https://registry.npmjs.org/istanbul-reports cache-miss
+299 http cache https://registry.npmjs.org/@deepseek-ai%2fcosmokit 17ms (cache hit)
+300 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fcosmokit set size:28562 disposed:false
+301 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fcosmokit dispose
+302 silly fetch manifest @bcoe/v8-coverage@^1.0.2
+303 silly packumentCache full:https://registry.npmjs.org/@bcoe%2fv8-coverage cache-miss
+304 http cache https://registry.npmjs.org/zod 21ms (cache hit)
+305 silly packumentCache full:https://registry.npmjs.org/zod set size:4183125 disposed:false
+306 silly fetch manifest ast-v8-to-istanbul@^1.0.0
+307 silly packumentCache full:https://registry.npmjs.org/ast-v8-to-istanbul cache-miss
+308 http cache https://registry.npmjs.org/@standard-schema%2fspec 35ms (cache hit)
+309 silly packumentCache full:https://registry.npmjs.org/@standard-schema%2fspec set size:27284 disposed:false
+310 silly packumentCache full:https://registry.npmjs.org/@standard-schema%2fspec dispose
+311 silly fetch manifest istanbul-lib-report@^3.0.1
+312 silly packumentCache full:https://registry.npmjs.org/istanbul-lib-report cache-miss
+313 http cache https://registry.npmjs.org/@deepseek-ai%2fcosmokit 29ms (cache hit)
+314 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fcosmokit set size:28562 disposed:true
+315 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fcosmokit dispose
+316 silly fetch manifest istanbul-lib-coverage@^3.2.2
+317 silly packumentCache full:https://registry.npmjs.org/istanbul-lib-coverage cache-miss
+318 http cache https://registry.npmjs.org/@deepseek-ai%2fdsh-util-crypto 31ms (cache hit)
+319 silly packumentCache full:https://registry.npmjs.org/@deepseek-ai%2fdsh-util-crypto set size:88149 disposed:false
+320 silly fetch manifest obug@^2.1.1
+321 silly packumentCache full:https://registry.npmjs.org/obug cache-miss
+322 http cache https://registry.npmjs.org/@standard-schema%2fspec 29ms (cache hit)
+323 silly packumentCache full:https://registry.npmjs.org/@standard-schema%2fspec set size:27284 disposed:true
+324 silly packumentCache full:https://registry.npmjs.org/@standard-schema%2fspec dispose
+325 silly fetch manifest vite@^6.0.0 || ^7.0.0 || ^8.0.0
+326 silly packumentCache full:https://registry.npmjs.org/vite cache-miss
+327 http cache https://registry.npmjs.org/tinyrainbow 26ms (cache hit)
+328 silly packumentCache full:https://registry.npmjs.org/tinyrainbow set size:33211 disposed:false
+329 silly fetch manifest pathe@^2.0.3
+330 silly packumentCache full:https://registry.npmjs.org/pathe cache-miss
+331 http cache https://registry.npmjs.org/undici-types 29ms (cache hit)
+332 silly packumentCache full:https://registry.npmjs.org/undici-types set size:292728 disposed:false
+333 silly fetch manifest std-env@^4.0.0-rc.1
+334 silly packumentCache full:https://registry.npmjs.org/std-env cache-miss
+335 http cache https://registry.npmjs.org/obug 31ms (cache hit)
+336 silly packumentCache full:https://registry.npmjs.org/obug set size:59677 disposed:false
+337 silly fetch manifest tinyexec@^1.0.2
+338 silly packumentCache full:https://registry.npmjs.org/tinyexec cache-miss
+339 http cache https://registry.npmjs.org/zod 42ms (cache hit)
+340 silly packumentCache full:https://registry.npmjs.org/zod set size:4183125 disposed:false
+341 silly fetch manifest picomatch@^4.0.3
+342 silly packumentCache full:https://registry.npmjs.org/picomatch cache-miss
+343 http cache https://registry.npmjs.org/@vitest%2futils 47ms (cache hit)
+344 silly packumentCache full:https://registry.npmjs.org/@vitest%2futils set size:643888 disposed:false
+345 silly fetch manifest tinybench@^2.9.0
+346 silly packumentCache full:https://registry.npmjs.org/tinybench cache-miss
+347 http cache https://registry.npmjs.org/zod 60ms (cache hit)
+348 silly packumentCache full:https://registry.npmjs.org/zod set size:4183125 disposed:false
+349 silly fetch manifest tinyglobby@^0.2.15
+350 silly packumentCache full:https://registry.npmjs.org/tinyglobby cache-miss
+351 http cache https://registry.npmjs.org/magicast 71ms (cache hit)
+352 silly packumentCache full:https://registry.npmjs.org/magicast set size:90121 disposed:false
+353 silly fetch manifest @vitest/spy@4.1.12
+354 silly packumentCache full:https://registry.npmjs.org/@vitest%2fspy cache-miss
+355 http cache https://registry.npmjs.org/std-env 73ms (cache hit)
+356 silly packumentCache full:https://registry.npmjs.org/std-env set size:92527 disposed:false
+357 silly fetch manifest expect-type@^1.3.0
+358 silly packumentCache full:https://registry.npmjs.org/expect-type cache-miss
+359 http cache https://registry.npmjs.org/istanbul-reports 72ms (cache hit)
+360 silly packumentCache full:https://registry.npmjs.org/istanbul-reports set size:148926 disposed:false
+361 silly fetch manifest magic-string@^0.30.21
+362 silly packumentCache full:https://registry.npmjs.org/magic-string cache-miss
+363 http cache https://registry.npmjs.org/@bcoe%2fv8-coverage 75ms (cache hit)
+364 silly packumentCache full:https://registry.npmjs.org/@bcoe%2fv8-coverage set size:20438 disposed:false
+365 silly fetch manifest @vitest/expect@4.1.12
+366 silly packumentCache full:https://registry.npmjs.org/@vitest%2fexpect cache-miss
+367 http cache https://registry.npmjs.org/ast-v8-to-istanbul 58ms (cache hit)
+368 silly packumentCache full:https://registry.npmjs.org/ast-v8-to-istanbul set size:111224 disposed:false
+369 silly fetch manifest @vitest/mocker@4.1.12
+370 silly packumentCache full:https://registry.npmjs.org/@vitest%2fmocker cache-miss
+371 http cache https://registry.npmjs.org/istanbul-lib-report 59ms (cache hit)
+372 silly packumentCache full:https://registry.npmjs.org/istanbul-lib-report set size:66223 disposed:false
+373 silly fetch manifest @vitest/runner@4.1.12
+374 silly packumentCache full:https://registry.npmjs.org/@vitest%2frunner cache-miss
+375 http cache https://registry.npmjs.org/istanbul-lib-coverage 59ms (cache hit)
+376 silly packumentCache full:https://registry.npmjs.org/istanbul-lib-coverage set size:75651 disposed:false
+377 silly fetch manifest es-module-lexer@^2.0.0
+378 silly packumentCache full:https://registry.npmjs.org/es-module-lexer cache-miss
+379 http cache https://registry.npmjs.org/obug 60ms (cache hit)
+380 silly packumentCache full:https://registry.npmjs.org/obug set size:59677 disposed:false
+381 silly packumentCache full:https://registry.npmjs.org/obug dispose
+382 silly fetch manifest @vitest/snapshot@4.1.12
+383 silly packumentCache full:https://registry.npmjs.org/@vitest%2fsnapshot cache-miss
+384 http cache https://registry.npmjs.org/std-env 57ms (cache hit)
+385 silly packumentCache full:https://registry.npmjs.org/std-env set size:92527 disposed:false
+386 silly packumentCache full:https://registry.npmjs.org/std-env dispose
+387 silly fetch manifest why-is-node-running@^2.3.0
+388 silly packumentCache full:https://registry.npmjs.org/why-is-node-running cache-miss
+389 http cache https://registry.npmjs.org/pathe 61ms (cache hit)
+390 silly packumentCache full:https://registry.npmjs.org/pathe set size:68788 disposed:false
+391 silly fetch manifest @vitest/pretty-format@4.1.12
+392 silly packumentCache full:https://registry.npmjs.org/@vitest%2fpretty-format cache-miss
+393 http cache https://registry.npmjs.org/tinyexec 58ms (cache hit)
+394 silly packumentCache full:https://registry.npmjs.org/tinyexec set size:71475 disposed:false
+395 http cache https://registry.npmjs.org/picomatch 42ms (cache hit)
+396 silly packumentCache full:https://registry.npmjs.org/picomatch set size:134451 disposed:false
+397 http cache https://registry.npmjs.org/vite 94ms (cache hit)
+398 silly packumentCache full:https://registry.npmjs.org/vite set size:39053498 disposed:false
+399 http cache https://registry.npmjs.org/tinyglobby 160ms (cache hit)
+400 silly packumentCache full:https://registry.npmjs.org/tinyglobby set size:54291 disposed:false
+401 http cache https://registry.npmjs.org/tinybench 182ms (cache hit)
+402 silly packumentCache full:https://registry.npmjs.org/tinybench set size:201537 disposed:false
+403 http cache https://registry.npmjs.org/expect-type 160ms (cache hit)
+404 silly packumentCache full:https://registry.npmjs.org/expect-type set size:191241 disposed:false
+405 http cache https://registry.npmjs.org/@vitest%2fspy 162ms (cache hit)
+406 silly packumentCache full:https://registry.npmjs.org/@vitest%2fspy set size:485073 disposed:false
+407 http cache https://registry.npmjs.org/magic-string 162ms (cache hit)
+408 silly packumentCache full:https://registry.npmjs.org/magic-string set size:379492 disposed:false
+409 http cache https://registry.npmjs.org/@vitest%2fexpect 160ms (cache hit)
+410 silly packumentCache full:https://registry.npmjs.org/@vitest%2fexpect set size:523901 disposed:false
+411 http cache https://registry.npmjs.org/@vitest%2fmocker 161ms (cache hit)
+412 silly packumentCache full:https://registry.npmjs.org/@vitest%2fmocker set size:389213 disposed:false
+413 http cache https://registry.npmjs.org/@vitest%2frunner 162ms (cache hit)
+414 silly packumentCache full:https://registry.npmjs.org/@vitest%2frunner set size:470591 disposed:false
+415 http cache https://registry.npmjs.org/why-is-node-running 159ms (cache hit)
+416 silly packumentCache full:https://registry.npmjs.org/why-is-node-running set size:52620 disposed:false
+417 http cache https://registry.npmjs.org/@vitest%2fpretty-format 158ms (cache hit)
+418 silly packumentCache full:https://registry.npmjs.org/@vitest%2fpretty-format set size:322997 disposed:false
+419 http cache https://registry.npmjs.org/es-module-lexer 162ms (cache hit)
+420 silly packumentCache full:https://registry.npmjs.org/es-module-lexer set size:238027 disposed:false
+421 http cache https://registry.npmjs.org/@vitest%2fsnapshot 163ms (cache hit)
+422 silly packumentCache full:https://registry.npmjs.org/@vitest%2fsnapshot set size:504599 disposed:false
+423 silly placeDep ROOT @biomejs/cli-android-arm64@2.6.9 OK for: @biomejs/biome@2.6.9 want: 2.6.9
+424 silly placeDep ROOT @biomejs/cli-android-x64@2.6.9 OK for: @biomejs/biome@2.6.9 want: 2.6.9
+425 silly placeDep ROOT @biomejs/cli-darwin-arm64@2.6.9 OK for: @biomejs/biome@2.6.9 want: 2.6.9
+426 silly placeDep ROOT @biomejs/cli-darwin-x64@2.6.9 OK for: @biomejs/biome@2.6.9 want: 2.6.9
+427 silly placeDep ROOT @biomejs/cli-linux-arm64@2.6.9 OK for: @biomejs/biome@2.6.9 want: 2.6.9
+428 silly placeDep ROOT @biomejs/cli-linux-arm64-musl@2.6.9 OK for: @biomejs/biome@2.6.9 want: 2.6.9
+429 silly placeDep ROOT @biomejs/cli-linux-x64@2.6.9 OK for: @biomejs/biome@2.6.9 want: 2.6.9
+430 silly placeDep ROOT @biomejs/cli-linux-x64-musl@2.6.9 OK for: @biomejs/biome@2.6.9 want: 2.6.9
+431 silly placeDep ROOT @biomejs/cli-win32-arm64@2.6.9 OK for: @biomejs/biome@2.6.9 want: 2.6.9
+432 silly placeDep ROOT @biomejs/cli-win32-x64@2.6.9 OK for: @biomejs/biome@2.6.9 want: 2.6.9
+433 silly placeDep ROOT @deepseek-ai/cosmokit@1.8.6 OK for: @deepseek-ai/cordis@4.0.5 want: ~1.8.6
+434 silly placeDep ROOT @standard-schema/spec@1.1.0 OK for: @deepseek-ai/cordis@4.0.5 want: ^1.1.0
+435 silly placeDep node_modules/@deepseek-ai/dsh-invariants @deepseek-ai/schemastery@3.18.5 OK for: @deepseek-ai/dsh-invariants@0.1.7-rc.2 want: ~3.18.4
+436 silly placeDep ROOT @deepseek-ai/dsh-timeout@0.1.7-rc.2 OK for: @deepseek-ai/dsh-llm@0.1.7-rc.2 want: 0.1.7-rc.2
+437 silly placeDep ROOT @deepseek-ai/dsh-util-crypto@0.1.7-rc.2 OK for: @deepseek-ai/dsh-llm@0.1.7-rc.2 want: 0.1.7-rc.2
+438 silly placeDep node_modules/@deepseek-ai/dsh-llm @deepseek-ai/schemastery@3.18.5 OK for: @deepseek-ai/dsh-llm@0.1.7-rc.2 want: ~3.18.4
+439 silly placeDep ROOT zod@4.6.7 OK for: @deepseek-ai/dsh-llm@0.1.7-rc.2 want: ^4.4.3
+440 silly placeDep node_modules/@deepseek-ai/dsh-sandbox-policy @deepseek-ai/schemastery@3.18.5 OK for: @deepseek-ai/dsh-sandbox-policy@0.1.7-rc.2 want: ~3.18.4
+441 silly placeDep node_modules/@deepseek-ai/dsh-system-prompt @deepseek-ai/schemastery@3.18.5 OK for: @deepseek-ai/dsh-system-prompt@0.1.7-rc.2 want: ~3.18.4
+442 silly placeDep node_modules/@deepseek-ai/dsh-tools @deepseek-ai/schemastery@3.18.5 OK for: @deepseek-ai/dsh-tools@0.1.7-rc.2 want: ~3.18.4
+443 silly placeDep node_modules/@deepseek-ai/dsh-user-approval @deepseek-ai/schemastery@3.18.5 OK for: @deepseek-ai/dsh-user-approval@0.1.7-rc.2 want: ~3.18.4
+444 silly placeDep node_modules/@deepseek-ai/schemastery @deepseek-ai/cosmokit@1.9.0 OK for: @deepseek-ai/schemastery@3.19.0 want: ~1.9.0
+445 silly placeDep ROOT undici-types@7.24.6 OK for: @types/node@24.19.4 want: >=7.24.0 <7.24.7
+446 silly placeDep ROOT @bcoe/v8-coverage@1.0.2 OK for: @vitest/coverage-v8@4.1.12 want: ^1.0.2
+447 silly placeDep ROOT @vitest/utils@4.1.12 OK for: @vitest/coverage-v8@4.1.12 want: 4.1.12
+448 silly placeDep ROOT ast-v8-to-istanbul@1.0.8 OK for: @vitest/coverage-v8@4.1.12 want: ^1.0.0
+449 silly placeDep ROOT istanbul-lib-coverage@3.2.2 OK for: @vitest/coverage-v8@4.1.12 want: ^3.2.2
+450 silly placeDep ROOT istanbul-lib-report@3.0.1 OK for: @vitest/coverage-v8@4.1.12 want: ^3.0.1
+451 silly placeDep ROOT istanbul-reports@3.2.0 OK for: @vitest/coverage-v8@4.1.12 want: ^3.2.0
+452 silly placeDep ROOT magicast@0.5.5 OK for: @vitest/coverage-v8@4.1.12 want: ^0.5.2
+453 silly placeDep ROOT obug@2.2.1 OK for: @vitest/coverage-v8@4.1.12 want: ^2.1.1
+454 silly placeDep ROOT std-env@4.3.0 OK for: @vitest/coverage-v8@4.1.12 want: ^4.0.0-rc.1
+455 silly placeDep ROOT tinyrainbow@3.2.0 OK for: @vitest/coverage-v8@4.1.12 want: ^3.1.0
+456 silly fetch manifest convert-source-map@^2.0.0
+457 silly packumentCache full:https://registry.npmjs.org/convert-source-map cache-miss
+458 silly fetch manifest js-tokens@^10.0.0
+459 silly packumentCache full:https://registry.npmjs.org/js-tokens cache-miss
+460 silly fetch manifest estree-walker@^3.0.3
+461 silly packumentCache full:https://registry.npmjs.org/estree-walker cache-miss
+462 silly fetch manifest @jridgewell/trace-mapping@^0.3.31
+463 silly packumentCache full:https://registry.npmjs.org/@jridgewell%2ftrace-mapping cache-miss
+464 silly fetch manifest make-dir@^4.0.0
+465 silly packumentCache full:https://registry.npmjs.org/make-dir cache-miss
+466 silly fetch manifest supports-color@^7.1.0
+467 silly packumentCache full:https://registry.npmjs.org/supports-color cache-miss
+468 silly fetch manifest html-escaper@^2.0.0
+469 silly packumentCache full:https://registry.npmjs.org/html-escaper cache-miss
+470 silly fetch manifest @babel/types@^7.29.7
+471 silly packumentCache full:https://registry.npmjs.org/@babel%2ftypes cache-miss
+472 silly fetch manifest @babel/parser@^7.29.7
+473 silly packumentCache full:https://registry.npmjs.org/@babel%2fparser cache-miss
+474 silly fetch manifest source-map-js@^1.2.1
+475 silly packumentCache full:https://registry.npmjs.org/source-map-js cache-miss
+476 http cache https://registry.npmjs.org/estree-walker 5ms (cache hit)
+477 silly packumentCache full:https://registry.npmjs.org/estree-walker set size:60887 disposed:false
+478 http cache https://registry.npmjs.org/make-dir 6ms (cache hit)
+479 silly packumentCache full:https://registry.npmjs.org/make-dir set size:34889 disposed:false
+480 http cache https://registry.npmjs.org/source-map-js 6ms (cache hit)
+481 silly packumentCache full:https://registry.npmjs.org/source-map-js set size:74837 disposed:false
+482 http cache https://registry.npmjs.org/supports-color 7ms (cache hit)
+483 silly packumentCache full:https://registry.npmjs.org/supports-color set size:124169 disposed:false
+484 http cache https://registry.npmjs.org/@jridgewell%2ftrace-mapping 8ms (cache hit)
+485 silly packumentCache full:https://registry.npmjs.org/@jridgewell%2ftrace-mapping set size:170909 disposed:false
+486 http cache https://registry.npmjs.org/@babel%2fparser 9ms (cache hit)
+487 silly packumentCache full:https://registry.npmjs.org/@babel%2fparser set size:774079 disposed:false
+488 http cache https://registry.npmjs.org/js-tokens 14ms (cache hit)
+489 silly packumentCache full:https://registry.npmjs.org/js-tokens set size:45162 disposed:false
+490 http cache https://registry.npmjs.org/html-escaper 13ms (cache hit)
+491 silly packumentCache full:https://registry.npmjs.org/html-escaper set size:29853 disposed:false
+492 http cache https://registry.npmjs.org/convert-source-map 15ms (cache hit)
+493 silly packumentCache full:https://registry.npmjs.org/convert-source-map set size:66997 disposed:false
+494 http cache https://registry.npmjs.org/@babel%2ftypes 15ms (cache hit)
+495 silly packumentCache full:https://registry.npmjs.org/@babel%2ftypes set size:526075 disposed:false
+496 silly placeDep ROOT @vitest/pretty-format@4.1.12 OK for: @vitest/utils@4.1.12 want: 4.1.12
+497 silly placeDep ROOT convert-source-map@2.0.0 OK for: @vitest/utils@4.1.12 want: ^2.0.0
+498 silly placeDep ROOT @jridgewell/trace-mapping@0.3.31 OK for: ast-v8-to-istanbul@1.0.8 want: ^0.3.31
+499 silly placeDep ROOT estree-walker@3.0.3 OK for: ast-v8-to-istanbul@1.0.8 want: ^3.0.3
+500 silly placeDep ROOT js-tokens@10.0.2 OK for: ast-v8-to-istanbul@1.0.8 want: ^10.0.0
+501 silly fetch manifest @jridgewell/resolve-uri@^3.1.0
+502 silly packumentCache full:https://registry.npmjs.org/@jridgewell%2fresolve-uri cache-miss
+503 silly fetch manifest @jridgewell/sourcemap-codec@^1.4.14
+504 silly packumentCache full:https://registry.npmjs.org/@jridgewell%2fsourcemap-codec cache-miss
+505 silly fetch manifest @types/estree@^1.0.0
+506 silly packumentCache full:https://registry.npmjs.org/@types%2festree cache-miss
+507 http cache https://registry.npmjs.org/@jridgewell%2fsourcemap-codec 4ms (cache hit)
+508 silly packumentCache full:https://registry.npmjs.org/@jridgewell%2fsourcemap-codec set size:65255 disposed:false
+509 http cache https://registry.npmjs.org/@types%2festree 4ms (cache hit)
+510 silly packumentCache full:https://registry.npmjs.org/@types%2festree set size:79476 disposed:false
+511 http cache https://registry.npmjs.org/@jridgewell%2fresolve-uri 5ms (cache hit)
+512 silly packumentCache full:https://registry.npmjs.org/@jridgewell%2fresolve-uri set size:60365 disposed:false
+513 silly placeDep ROOT @jridgewell/resolve-uri@3.1.3 OK for: @jridgewell/trace-mapping@0.3.31 want: ^3.1.0
+514 silly placeDep ROOT @jridgewell/sourcemap-codec@1.6.0 OK for: @jridgewell/trace-mapping@0.3.31 want: ^1.4.14
+515 silly placeDep ROOT @types/estree@1.0.11 OK for: estree-walker@3.0.3 want: ^1.0.0
+516 silly placeDep ROOT make-dir@4.0.0 OK for: istanbul-lib-report@3.0.1 want: ^4.0.0
+517 silly placeDep ROOT supports-color@7.2.0 OK for: istanbul-lib-report@3.0.1 want: ^7.1.0
+518 silly fetch manifest semver@^7.5.3
+519 silly packumentCache full:https://registry.npmjs.org/semver cache-miss
+520 silly fetch manifest has-flag@^4.0.0
+521 silly packumentCache full:https://registry.npmjs.org/has-flag cache-miss
+522 http cache https://registry.npmjs.org/semver 1ms (cache hit)
+523 silly packumentCache full:https://registry.npmjs.org/semver set size:227320 disposed:false
+524 http cache https://registry.npmjs.org/has-flag 3ms (cache hit)
+525 silly packumentCache full:https://registry.npmjs.org/has-flag set size:15180 disposed:false
+526 silly placeDep ROOT html-escaper@2.0.2 OK for: istanbul-reports@3.2.0 want: ^2.0.0
+527 silly placeDep ROOT @babel/parser@7.29.15 OK for: magicast@0.5.5 want: ^7.29.7
+528 silly placeDep ROOT @babel/types@7.29.15 OK for: magicast@0.5.5 want: ^7.29.7
+529 silly placeDep ROOT source-map-js@1.2.4 OK for: magicast@0.5.5 want: ^1.2.1
+530 silly fetch manifest @babel/types@^7.29.15
+531 silly packumentCache full:https://registry.npmjs.org/@babel%2ftypes cache-hit
+532 silly fetch manifest @babel/helper-string-parser@^7.29.15
+533 silly packumentCache full:https://registry.npmjs.org/@babel%2fhelper-string-parser cache-miss
+534 silly fetch manifest @babel/helper-validator-identifier@^7.29.7
+535 silly packumentCache full:https://registry.npmjs.org/@babel%2fhelper-validator-identifier cache-miss
+536 http cache https://registry.npmjs.org/@babel%2fhelper-validator-identifier 1ms (cache hit)
+537 silly packumentCache full:https://registry.npmjs.org/@babel%2fhelper-validator-identifier set size:132572 disposed:false
+538 http cache https://registry.npmjs.org/@babel%2fhelper-string-parser 2ms (cache hit)
+539 silly packumentCache full:https://registry.npmjs.org/@babel%2fhelper-string-parser set size:108540 disposed:false
+540 silly placeDep ROOT @babel/helper-string-parser@7.29.15 OK for: @babel/types@7.29.15 want: ^7.29.15
+541 silly placeDep ROOT @babel/helper-validator-identifier@7.29.7 OK for: @babel/types@7.29.15 want: ^7.29.7
+542 silly placeDep ROOT semver@7.8.6 OK for: make-dir@4.0.0 want: ^7.5.3
+543 silly placeDep ROOT has-flag@4.0.0 OK for: supports-color@7.2.0 want: ^4.0.0
+544 silly fetch manifest @types/node@^20.0.0 || ^22.0.0 || >=24.0.0
+545 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+546 http cache https://registry.npmjs.org/@types%2fnode 11ms (cache hit)
+547 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:11226587 disposed:false
+548 silly fetch manifest @vitejs/devtools@^0.7.1 || ^0.8.0
+549 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools cache-miss
+550 http cache https://registry.npmjs.org/@vitejs%2fdevtools 2ms (cache hit)
+551 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools set size:342377 disposed:false
+552 silly fetch manifest @vitejs/devtools-oxc@^0.8.3
+553 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-oxc cache-miss
+554 http cache https://registry.npmjs.org/@vitejs%2fdevtools-oxc 1ms (cache hit)
+555 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-oxc set size:92765 disposed:false
+556 silly fetch manifest @vitejs/devtools-rolldown@^0.8.3
+557 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-rolldown cache-miss
+558 http cache https://registry.npmjs.org/@vitejs%2fdevtools-rolldown 4ms (cache hit)
+559 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-rolldown set size:249601 disposed:false
+560 silly fetch manifest @vitejs/devtools-vite@^0.8.3
+561 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-vite cache-miss
+562 http cache https://registry.npmjs.org/@vitejs%2fdevtools-vite 1ms (cache hit)
+563 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-vite set size:178181 disposed:false
+564 silly fetch manifest @vitejs/devtools-vitest@^0.8.3
+565 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-vitest cache-miss
+566 http cache https://registry.npmjs.org/@vitejs%2fdevtools-vitest 1ms (cache hit)
+567 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-vitest set size:65991 disposed:false
+568 silly fetch manifest vitest@*
+569 silly packumentCache full:https://registry.npmjs.org/vitest cache-miss
+570 http cache https://registry.npmjs.org/vitest 3ms (cache hit)
+571 silly packumentCache full:https://registry.npmjs.org/vitest set size:2315392 disposed:false
+572 silly fetch manifest @vitest/browser-playwright@5.1.2
+573 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-playwright cache-hit
+574 silly fetch manifest vitest@4.1.12
+575 silly packumentCache full:https://registry.npmjs.org/vitest cache-miss
+576 http cache https://registry.npmjs.org/vitest 3ms (cache hit)
+577 silly packumentCache full:https://registry.npmjs.org/vitest set size:2315392 disposed:false
+578 silly fetch manifest @vitest/coverage-v8@4.1.12
+579 silly packumentCache full:https://registry.npmjs.org/@vitest%2fcoverage-v8 cache-hit
+580 verbose stack TypeError: Cannot read properties of null (reading 'edgesOut')
+580 verbose stack     at #loadPeerSet (/Users/bvezina/.hermes/node/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:1289:38)
+580 verbose stack     at async #loadPeerSet (/Users/bvezina/.hermes/node/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:1297:11)
+580 verbose stack     at async #loadPeerSet (/Users/bvezina/.hermes/node/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:1297:11)
+580 verbose stack     at async #loadPeerSet (/Users/bvezina/.hermes/node/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:1297:11)
+580 verbose stack     at async #buildDepStep (/Users/bvezina/.hermes/node/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:904:11)
+580 verbose stack     at async Arborist.buildIdealTree (/Users/bvezina/.hermes/node/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:181:7)
+580 verbose stack     at async Promise.all (index 1)
+580 verbose stack     at async Arborist.reify (/Users/bvezina/.hermes/node/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:133:5)
+580 verbose stack     at async Install.exec (/Users/bvezina/.hermes/node/lib/node_modules/npm/lib/commands/install.js:150:5)
+580 verbose stack     at async Npm.exec (/Users/bvezina/.hermes/node/lib/node_modules/npm/lib/npm.js:207:9)
+581 error Cannot read properties of null (reading 'edgesOut')
+582 silly unfinished npm timer reify 1795714347403
+583 silly unfinished npm timer reify:loadTrees 1795714347403
+584 silly unfinished npm timer idealTree:buildDeps 1795714347412
+585 silly unfinished npm timer idealTree:node_modules/vitest 1795714348164
+586 verbose cwd /Users/bvezina/Documents/deepseek-harness/default-workspace/dsh-odoo
+587 verbose os Darwin 27.0.0
+588 verbose node v22.23.1
+589 verbose npm  v10.9.8
+590 verbose exit 1
+591 verbose code 1
+592 error A complete log of this run can be found in: /Users/bvezina/Documents/deepseek-harness/default-workspace/dsh-odoo/.npm-cache/_logs/2026-11-26T17_32_27_259Z-debug-0.log
